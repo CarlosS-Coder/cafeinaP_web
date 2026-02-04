@@ -1,0 +1,8 @@
+
+{
+  "name": "Cafeína Project - White Label Specialty Coffee",
+  "description": "Landing page for a B2B white-label coffee business in Colombia, targeting businesses and event planners with premium customizable coffee bags.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
